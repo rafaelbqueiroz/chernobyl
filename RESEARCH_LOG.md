@@ -28,3 +28,7 @@ The checks cover small-sample enumeration, null rejection bounds, symmetry, the 
 ## Next decision
 
 Determine whether geographic boundaries, outcome definitions, screening information and person-time can be matched. Record exclusions before examining associations. If essential fields are missing, report coverage gaps.
+
+## 2026-12-27 · D06 · Versioning
+
+Use commit IDs for daily work and dated tags for reviewed research milestones. A single project-wide software counter would conflate editing, methodological changes and releases. Preserve both earlier draft labels.

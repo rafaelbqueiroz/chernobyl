@@ -1,6 +1,6 @@
 # Research protocol and statistical analysis plan
 
-**v0.2 · 27 December 2026 · Working draft**  
+**Working draft · See VERSIONING.md for citation policy**  
 [Evidence register](EVIDENCE.md) · [Decision history](RESEARCH_LOG.md)
 
 ## 1. Questions and status

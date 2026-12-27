@@ -17,3 +17,5 @@ Write documentation, comments, figure labels, issue descriptions and commit mess
 - Are uncertainty, alternative explanations and missing data visible beside the claim?
 - Does the wording stay within the study design? Avoid individual causal claims from regional associations.
 - Are null, conflicting and inconclusive results retained?
+
+Follow the [versioning policy](VERSIONING.md). Keep daily work under Unreleased.
