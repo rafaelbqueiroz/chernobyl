@@ -59,3 +59,11 @@ The archived CSV files passed checksum and reconciliation tests before publicati
 - D16. After baseline calculations, inspect SSM and SGU metadata separately. No linkage performed. Distinguish tiles and mixed survey vintages from numeric deposition estimates. Clarify ERA5 scope in F01. Archive public aggregate inputs for offline reproduction because a repeat SCB request returned HTTP 503.
 
 R02. Following a transient SCB error, both source tables were retrieved again and the normalized CSV matched byte for byte. The offline analysis reproduced both published result tables. All 11 unit tests, both review integrity checks and the internal link audit passed.
+
+## 2026-12-27 · D17–D19 · SE02
+
+- D17. After seeing SE01 rankings, defer etiologic work and keep screening paused. Commit 6edecba14c9a8ce7bd03a3dd359ee93869a84849 recorded the historical validation plan before fitting. Only 1970–1985 outcomes entered the analysis.
+- D18. Apply the locked rule to the [1978 placebo](sweden/se02/README.md). Select county-trend DiD despite wider intervals because the more precise methods exceeded the drift limit. Record the conditional design in section 8 of the protocol. No later outcome access authorized by this decision.
+- D19. Keep the [environmental extraction](sweden/se02/environment/README.md) separate. Verify two levels of precision, preserve the Heby discrepancy, and defer geographic linkage. No individual dose estimates.
+
+R03. The historical output files and adjacency reproduced byte for byte. A regression test caught rounding of 19/21 coverage in the CSV. The rule now compares recovered integer counts and selection is unchanged. All 17 unit tests, both review checks and internal links passed. The environmental extractor reproduced both hashes. No release or independent review.

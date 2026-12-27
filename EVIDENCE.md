@@ -44,3 +44,11 @@ These are planned uses. No completed checklist, formal registration or independe
 ## C03 · SE01 exploratory baseline
 
 [Source and methods](sweden/README.md) · [County estimates](sweden/counties.csv) · [Conditional tests](sweden/tests.csv). Unequal recorded incidence in 1970–1985 is not evidence about accident effects. The SSM and SGU inventory is separate.
+
+## C04 · SE02 trend heterogeneity and placebo selection
+
+[Global test](sweden/se02/global_test.csv) · [Slopes](sweden/se02/slopes.csv) · [Benchmark](sweden/se02/benchmark.csv). Relative trends varied before 1986. Only trend DiD met both simulation limits and the historical coverage threshold. The Bayesian model minimized historical error. [Assumptions and interpretation](sweden/se02/README.md).
+
+## C05 · Environmental availability
+
+[Source audit](sweden/se02/environment/README.md). Two published county series agree to rounding. Municipal parent codes require reconciliation before any linkage. No health inference follows.

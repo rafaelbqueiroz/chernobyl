@@ -1,6 +1,7 @@
 # Change history
 
 ## Unreleased
+- Added [SE02 historical validation](sweden/se02/README.md) and an independent Swedish Cs-137 source audit. No outcome linkage.
 - Completed [SE01](sweden/README.md), an exploratory 21-county baseline audit. Screening remains paused.
 - Checked [Swedish registry and weather availability](feasibility/README.md) and audited CI5plus time coverage.
 

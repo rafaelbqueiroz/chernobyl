@@ -67,3 +67,9 @@ For E06, separate estimates through 2005 from later projections. Match populatio
 ## 7. SE01 exploratory amendment
 
 The [county baseline](sweden/README.md) uses 1970–1985 at the project owner’s request, extending the historical window in section 5 for this pilot only. It is a descriptive all-age analysis with no exposure linkage. The [time restriction and audit](sweden/PLAN.md) apply only to SE01. Priority A screening is paused.
+
+## 8. SE02 historical design decision · 2026-12-27
+
+D17–D19. The [plan](sweden/se02/PLAN.md) and [results](sweden/se02/README.md) select county-specific linear trend DiD as the primary candidate for an eight-year comparative analysis. Freeze the training-only age-sex standard, additive ratio gap against expected-count-weighted donors and extrapolation of the pre-period difference. Retain the specified Bayesian predictor for sensitivity and ridge synthetic control as a comparator. No substitution based on later results.
+
+Keep diagnoses after 1985 closed. Before access, resolve geographic discrepancies, specify the estimand, exposure contrast, donor eligibility and spillover assumptions, latency, time windows, multiplicity and uncertainty plan. Revalidate the actual donor design and assess power using pre-1986 and simulated inputs only. The placebo used all remaining counties as peers and does not establish untreated controls. If identification or calibration fails, stop causal estimation and record a dated amendment. No exposure linkage or formal preregistration has occurred.

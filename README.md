@@ -4,6 +4,8 @@
 
 How large would a difference in cancer rates have to be for a study to detect it? This project starts with that question before attempting to interpret cancer incidence or mortality after the 1986 Chernobyl accident.
 
+**[SE02 historical validation](sweden/se02/README.md)** · The 1978 placebo selected county-trend DiD under the recorded rule. The Bayesian model had lower prediction error. [Swedish Cs-137 sources](sweden/se02/environment/README.md) remain separate.
+
 **[Sweden baseline, 1970–1985](sweden/README.md)** · Recorded thyroid cancer incidence differed across counties after standardization. This result concerns only the historical baseline. No deposition layer was linked to cancer records. The [initial data audit](feasibility/README.md) and [power example](power.py) are separate. No attributable cases or deaths have been estimated. The protocol has not been formally preregistered or peer reviewed.
 
 [Versioning](VERSIONING.md) · [Change history](CHANGELOG.md) · [Research protocol](PROTOCOL.md) · [Evidence and sources](EVIDENCE.md) · [Research log](RESEARCH_LOG.md) · [Contribution guide](CONTRIBUTING.md)
