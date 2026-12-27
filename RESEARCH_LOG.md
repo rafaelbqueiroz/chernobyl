@@ -1,0 +1,30 @@
+# Research log
+
+Entries distinguish historical reconstruction from contemporaneous decisions. Add corrections as new entries. Dates refer to project decisions.
+
+## 2026-12-27 · v0.1 · Retrospective entry
+
+[Initial overview](https://github.com/rafaelbqueiroz/chernobyl/commit/f6df74ff216f75eb1e33dcc70736922410ee2dee) and [initial protocol and code](https://github.com/rafaelbqueiroz/chernobyl/commit/11cb0f7401c7f428c492a6fe8fe40b97b0946381).
+
+- D01. Start with conditional power because aggregate event totals alone cannot identify attributable cases. Equal person-time and independence simplify the example and limit its applicability.
+- D02. Keep a European feasibility pilot separate from worldwide coverage. No registry contrasts were analyzed. Published results and the synthetic calculations were already known when this entry was written.
+
+## 2026-12-27 · v0.2 · Documentation revision
+
+- D03. Adopt English for maintained documentation and future changes. Retain the Portuguese history for provenance. No changes to the statistical model, scenario grid or CSV.
+- D04. Separate calculated results, external evidence and proposed work. Choose a scoping review to map available evidence before selecting any narrower synthesis. No claim of novelty or completed review.
+- D05. Require a prospective record of decisions for any future confirmatory work. The initial calculation cannot be retrospectively preregistered. No registration identifier has been issued for this project.
+
+### R01 · Local reproduction of C01
+
+Python 3.12.16, SciPy 1.17.0. Commands are in the [README](README.md). Five unit tests passed. Regeneration produced 30 scenarios and the same CSV bytes. The reference SHA-256 of power.csv is shown below.
+
+```text
+32e3185a5eaed917b961fd48c7a6b00d7543afdb302590b04b07b8b3ca6f5357
+```
+
+The checks cover small-sample enumeration, null rejection bounds, symmetry, the 80% threshold and invalid inputs. Local reproduction does not establish external validity or independent replication.
+
+## Next decision
+
+Determine whether geographic boundaries, outcome definitions, screening information and person-time can be matched. Record exclusions before examining associations. If essential fields are missing, report coverage gaps.

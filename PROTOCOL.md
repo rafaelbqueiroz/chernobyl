@@ -1,53 +1,65 @@
-# Protocolo preliminar e plano de análise · v0.1
+# Research protocol and statistical analysis plan
 
-27 de dezembro de 2026. Documento para revisão pública. A análise de poder idealizada já foi executada. As etapas com registros históricos permanecem propostas. Antes de examinar associações, depositar a versão final datada em registro público com identificador persistente, arquivar os parâmetros e documentar emendas com motivo e data.
+**v0.2 · 27 December 2026 · Working draft**  
+[Evidence register](EVIDENCE.md) · [Decision history](RESEARCH_LOG.md)
 
-## 1. Pergunta e escopo
+## 1. Questions and status
 
-Que diferenças entre taxas de câncer seriam detectáveis nos registros disponíveis após o acidente de 26 de abril de 1986? A cobertura ambiental será investigada mundialmente, com piloto europeu pela disponibilidade de medições. Não extrapolar resultados europeus para o restante do mundo.
-
-A quantidade primária por enquanto é o menor aumento relativo detectável com 80% de poder em dois grupos hipotéticos. A etapa epidemiológica proposta compara taxas agregadas de incidência de câncer de tireoide em coortes expostas em idades jovens. Mortalidade pela mesma causa será analisada separadamente. Outros tumores ficam para protocolos posteriores. Não existe pressuposto de excesso.
-
-## 2. Cálculo reproduzível
-
-Se duas contagens independentes seguem distribuições de Poisson com igual pessoa-tempo, condicionando ao total n, a contagem do segundo grupo segue uma binomial com probabilidade p = RR/(1+RR), onde RR é a razão entre as taxas do segundo e do primeiro grupo. Sob igualdade, p = 0,5.
-
-Para cada n, escolher o maior k com P(X ≤ k | p = 0,5) ≤ 0,025. Rejeitar se X ≤ k ou X ≥ n − k. A soma dessas probabilidades sob outra razão fornece o poder condicional bilateral. A discrição pode produzir tamanho efetivo inferior a 5%. Resolver numericamente para RR > 1 com poder 0,80. O aumento relativo é 100 × (RR − 1) em porcentagem.
-
-A grade usa cinco totais de mil a dez milhões e seis razões de 1 a 1,10. São exemplos matemáticos, sem ajuste aos dados de Chernobyl. Em particular, 1,0001 é um cenário arbitrário. Uma fração de casos atribuíveis numa população não determina a razão de taxas entre duas regiões.
-
-## 3. Inventário e critérios de entrada
-
-| Fonte | Uso planejado | Limite a verificar |
+| Question | Unit and target | Status |
 |---|---|---|
-| [ERA5 em superfície](https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels) e [em altitude](https://cds.climate.copernicus.eu/datasets/reanalysis-era5-pressure-levels) | Descrever chuva e circulação de 26/04 a 30/06/1986 | Reanálise meteorológica não mede radioatividade |
-| [Evangeliou et al., 2016](https://pubmed.ncbi.nlm.nih.gov/27376994/) | Inventariar medições europeias de ar e deposição | Confirmar acesso aos arquivos originais e distinguir pontos medidos de superfícies interpoladas |
-| [CI5plus](https://ci5.iarc.who.int/CI5plus/) | Casos e denominadores por registro, sexo, idade e período | A versão consultada chega no máximo a 2017. Conferir ano inicial e lacunas por registro |
-| [OMS](https://platform.who.int/mortality) | Óbitos por causa básica | Estatísticas nacionais podem não coincidir com territórios dos registros de incidência |
-| [Brenner et al., 2011](https://pubmed.ncbi.nlm.nih.gov/21406336/) | Evidência de dose individual e rastreamento repetido | Não inferir dose individual a partir do município |
-| [Cardis et al., 2006](https://pubmed.ncbi.nlm.nih.gov/16628547/) e [síntese da IARC](https://www.iarc.who.int/wp-content/uploads/2018/07/IARCBriefingChernobyl.pdf) | Examinar projeções europeias | A projeção até 2065 continua incompleta |
+| What difference can an idealized comparison detect? | Minimum rate ratio above one at 80% conditional power | Completed before formal registration |
+| Do environmental and health records overlap? | Registry catchment, year, age and sex, with documented denominators | Proposed feasibility assessment |
+| Do regional rates vary with reconstructed thyroid dose? | Area-level incidence rate ratio per 0.1 Gy difference in estimated mean thyroid dose | Conditional on feasibility and a frozen analysis plan |
+| Can published projections be evaluated? | Comparable excess estimates over matched populations and time horizons | Comparability review proposed |
 
-Para cada arquivo registrar origem, data, versão, licença, unidade, cobertura, identificador geográfico, integridade e transformações. Guardar contagens suprimidas e anos ausentes como ausentes. Não publicar microdados nem redistribuir arquivos sem licença compatível.
+The environmental inventory may cover multiple continents. Begin with Europe because a regional compilation is documented in E02. Report coverage explicitly. No worldwide extrapolation, individual attribution or causal estimate is planned under this protocol.
 
-## 4. Exposição ambiental e validação
+## 2. Completed conditional power analysis
 
-Começar com medições históricas documentadas. Separar concentração no ar (Bq/m³), deposição (Bq/m²) e dose absorvida na tireoide (Gy). Registrar nuclídeo, janela de coleta, data de referência da correção por decaimento, incerteza e limite de detecção. Identificar duplicatas entre compilações. Não substituir dose de iodo-131 por deposição de césio-137.
+Assume independent Poisson counts for two groups with equal person-time. Given their combined count n, the second count X follows a binomial distribution with probability p = RR / (1 + RR), where RR is the second rate divided by the first. The null hypothesis is RR = 1.
 
-Comparar mapas históricos com estações independentes por blocos geográficos. Relatar cobertura, erros absolutos medianos e viés por país e matriz. Se os pontos já contribuíram para o mapa, rotular a comparação como verificação interna. Sem dados ambientais independentes, limitar a entrega a inventário e descrição. Não inferir exposição humana apenas pela passagem de uma massa de ar.
+Choose the largest integer k with P(X ≤ k | p = 0.5) ≤ 0.025. Reject for X ≤ k or X ≥ n − k. If k = −1, rejection is impossible. The sum of the two tail probabilities under a specified alternative gives conditional power. The actual null rejection probability can be below 0.05. Solve numerically for RR > 1 at 80% power. Report 100 × (RR − 1) as a percentage increase.
 
-## 5. Etapa epidemiológica condicionada à viabilidade
+The grid crosses five totals from 1,000 to 10,000,000 with six rate ratios (1, 1.0001, 1.001, 1.01, 1.05, 1.10). These choices illustrate sensitivity to sample size. A population attributable fraction cannot be substituted for a between-group rate ratio.
 
-- Selecionar registros pela qualidade dos metadados antes de consultar diferenças nas taxas. Exigir limites territoriais harmonizáveis, contagens e pessoas-tempo por sexo e idade, histórico de classificação e informação sobre rastreamento. Registrar exclusões.
-- Priorizar pessoas com menos de 18 anos em 26/04/1986. Se houver apenas anos de nascimento, usar 1969–1985 como aproximação conservadora e excluir anos ambíguos. Não reconstruir coorte individual de faixas etárias largas. Verificar residência em 1986 e migração. Com residência apenas ao diagnóstico, limitar a interpretação à área de registro.
-- Avaliar 1976–1985 para tendências históricas por idade, 1986–1990 como transição e 1991 até o último ano comum como seguimento. A tendência histórica por idade não é seguimento das mesmas pessoas. Não presumir que as bases cobrem todas as janelas.
-- Se houver doses médias de tireoide defensáveis, estimar a razão de taxas por 0,1 Gy de diferença na média regional. Usar contagens anuais, log de pessoas-tempo como offset, ajuste por idade, sexo, ano, país e intensidade de rastreamento, com incerteza agrupada por região. Verificar variação de dose dentro de país, sobreposição de covariáveis e dependência espacial. Não ajustar simultaneamente efeitos fixos regionais e uma exposição constante por região.
-- Comparar estratos com rastreamento semelhante, restringir a períodos com protocolo de exame estável e examinar tumores por tamanho ou estágio quando disponíveis. Investigar mudanças de codificação, acesso ao diagnóstico e disponibilidade de iodo alimentar. Usar coortes nascidas a partir de 1988 como comparação exploratória para exposição aguda, considerando diferenças de período e idade.
-- Se exposição e rastreamento forem inseparáveis, faltar denominador ou não houver contrastes comparáveis, publicar a limitação e interromper a inferência correspondente. Sem dados individuais, qualquer associação estimada permanece ecológica.
+### CSV dictionary
 
-## 6. Poder real e confronto com projeções
+| Column | Definition |
+|---|---|
+| synthetic_total_events | Fixed total across both groups for one outcome |
+| rate_ratio | Assumed second-to-first rate ratio |
+| rejection_probability | Conditional power, or type I error at RR = 1 |
+| minimum_rr_80pct | Numerically estimated rate ratio at 80% power for this total |
+| lower_inclusive, upper_inclusive | Rejection boundaries for the second count |
 
-Antes do ajuste epidemiológico, simular sob o desenho observado com denominadores desiguais, sobredispersão, correlação regional, erro de exposição e mudanças de diagnóstico. Fixar parâmetros com fontes externas e registrar a grade antes de examinar o contraste principal. Usar ao menos 5.000 repetições por cenário e relatar erro Monte Carlo, falsos positivos, poder e cobertura dos intervalos. Não calcular poder retrospectivo a partir do efeito encontrado.
+## 3. Documentation before empirical analysis
 
-Conferir a população, o cenário sem acidente, os períodos e as incertezas de Cardis et al. Separar as estimativas até 2005 das projeções posteriores. Só comparar horizontes intermediários quando houver previsão correspondente reproduzível e uma estimativa independente do excesso com incerteza. Não interpolar linearmente até 2065 nem comparar excesso projetado com total bruto observado. Na ausência de contrafactual defensável, publicar uma auditoria de comparabilidade.
+Record eligibility decisions from metadata before inspecting exposure–outcome contrasts. Document prior access to data and published findings. Freeze the search strategy, jurisdiction list, age bands, outcome definitions, exposure sources, covariates, exclusions, sensitivity analyses and code version in a timestamped public registration before confirmatory work. Add its persistent identifier here. Log later deviations with dates, reasons and knowledge of results. Classify unplanned analyses as exploratory.
 
-Apresentar efeitos absolutos e relativos, intervalos de 95%, decisões de exclusão e resultados inconclusivos. Não converter ausência de significância em prova de ausência de efeito. Não atribuir mortes individuais nem somar populações sobrepostas.
+For a scoping review, define databases, complete search strings, dates, language limits, deduplication, screening, exclusion reasons and extraction fields. Report the selection flow using PRISMA-ScR. Current references are a targeted source inventory. No systematic or scoping review has been completed.
+
+## 4. Environmental evidence
+
+Use E01 for meteorological context from 26 April through 30 June 1986. Inventory historical monitoring separately using E02. Distinguish air concentration (Bq/m³), deposition (Bq/m²) and absorbed thyroid dose (Gy). Record isotope, sample window, decay reference date, uncertainty, detection limit and duplicates across compilations. Do not use caesium-137 deposition as a substitute for iodine-131 thyroid dose.
+
+Assess published maps against independent stations in spatial blocks. Report coverage, median absolute errors and signed bias by country and sample medium. If a station contributed to the map, label its comparison internal. Where independence cannot be established, report descriptive coverage only. Weather alone cannot identify individual uptake.
+
+## 5. Proposed registry study
+
+**Eligibility.** Require harmonizable boundaries, age- and sex-specific counts and person-time, coding history and information on screening. Assess completeness and migration. Retain missing and suppressed cells as distinct unknowns. Do not treat them as zero. Record each inclusion and exclusion. Review data terms, privacy and ethics requirements before access.
+
+**Population.** Prioritize residents younger than 18 on 26 April 1986. If only birth year is known, use 1969–1985 as a conservative subset and exclude ambiguous years. Do not infer individual histories from broad age bands. If only residence at diagnosis is available, restrict interpretation to the registration area.
+
+**Outcomes and periods.** Primary outcome is incident thyroid cancer. Analyze thyroid cancer mortality separately as secondary. Defer other cancers. Assess 1976–1985 for age-specific historical trends, 1986–1990 as a transition period and 1991 through the last common year for follow-up. Earlier age-specific rates describe different cohorts. Verify coverage using E03 and E04. Do not assume complete follow-up through 2026.
+
+**Model.** If defensible mean thyroid doses exist, fit a Poisson rate model to annual counts with a log person-time offset, adjusting for age, sex, calendar year, country and screening intensity. Assess within-country exposure variation, covariate overlap, overdispersion, region-level clustering and spatial dependence. Avoid fitting time-invariant regional exposure alongside region fixed effects. Specify the uncertainty estimator and minimum usable cluster count before fitting. Report absolute rate differences and rate ratios with 95% intervals.
+
+**Detection bias.** Compare strata with similar screening and periods with stable examination protocols. Examine tumor size or stage if available. Assess coding, diagnostic access and dietary iodine. Explore cohorts born from 1988 onward as a comparison for acute exposure, acknowledging age and period differences. E05 illustrates individual dosimetry under repeated screening. Aggregate registry data cannot reproduce that design.
+
+**Stopping rules.** If denominators are absent, dose contrasts lack support, or screening and dose cannot be separated, stop the corresponding inferential analysis and report the limitation. A regional association alone cannot establish individual risk. Do not interpret a nonsignificant result as evidence of zero effect.
+
+## 6. Design-specific power and projections
+
+Before fitting the primary contrast, plan simulations using ADEMP. Define aims, data-generating mechanisms, estimands, methods and performance measures. Include unequal denominators, overdispersion, regional dependence, exposure error and changes in detection. Justify parameter ranges from external evidence, freeze the grid and record seeds and software. Use at least 5,000 replicates per scenario. Report Monte Carlo uncertainty, false positive rates, power, interval coverage and failed fits. Do not calculate retrospective power from the observed effect.
+
+For E06, separate estimates through 2005 from later projections. Match populations, counterfactuals, time horizons and uncertainties. Require a reproducible prediction for the selected endpoint and an independent estimate of excess risk. Do not interpolate linearly to 2065, compare predicted excess with total observed counts or add overlapping populations. If the counterfactual is unsupported, publish a comparability assessment only.

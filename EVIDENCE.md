@@ -1,0 +1,30 @@
+# Evidence register
+
+Last reviewed 27 December 2026. This selective inventory records what each source can support. Source listings do not establish data access, independent validation or permission to redistribute.
+
+## C01 · Conditional power under hypothetical assumptions
+
+**Status:** calculated and reproduced locally. **Scope:** the two-group design in [section 2](PROTOCOL.md).
+
+For 100,000 combined events and RR = 1.01, the rejection probability is 0.348284962. The complement is 0.651715038. All five rows of the [README](README.md) use the RR = 1.01 rows in [power.csv](power.csv). Convert rejection probabilities to percentages and subtract one from minimum_rr_80pct before converting to percentages. Values rounding to 100% are displayed as >99.99%.
+
+**Trace:** [inputs and algorithm](power.py) → [tests](test_power.py) → [run record](RESEARCH_LOG.md). The calculation makes no claim about actual power in any country or the magnitude of any historical effect.
+
+## External sources
+
+| ID | Source | Supported use | Limitation |
+|---|---|---|---|
+| E01 | Copernicus ERA5 [single levels](https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels) and [pressure levels](https://cds.climate.copernicus.eu/datasets/reanalysis-era5-pressure-levels) | Historical meteorological reanalysis | Does not measure radioactive contamination |
+| E02 | [Evangeliou et al., 2016](https://pubmed.ncbi.nlm.nih.gov/27376994/) | European air and deposition compilation | Verify original records, interpolation and station overlap |
+| E03 | [IARC CI5plus](https://ci5.iarc.who.int/CI5plus/) | Annual incidence in selected populations, through 2017 at most in the consulted edition | Start years, coverage and denominators require registry checks |
+| E04 | [WHO Mortality Database](https://platform.who.int/mortality) | Deaths by cause, age, sex, year and territory | Boundaries and completeness may differ from incidence registries |
+| E05 | [Brenner et al., 2011](https://pubmed.ncbi.nlm.nih.gov/21406336/) | Ukrainian study with individual dose estimation and repeated thyroid screening | Does not identify a worldwide effect |
+| E06 | [Cardis et al., 2006](https://pubmed.ncbi.nlm.nih.gov/16628547/) and [IARC briefing](https://www.iarc.who.int/wp-content/uploads/2018/07/IARCBriefingChernobyl.pdf) | Model-based European cancer projections through 2065 | Projections cannot be counted as confirmed cases or deaths |
+
+## Methods selected for later stages
+
+- [PRISMA-ScR](https://www.prisma-statement.org/scoping) for reporting a future scoping review.
+- [STROBE](https://www.strobe-statement.org/) and [RECORD](https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1001885) for applicable observational and routinely collected data reporting items. Document which items apply to an ecological design.
+- [Morris, White and Crowther, 2019](https://doi.org/10.1002/sim.8086) for designing future simulations using ADEMP.
+
+These are planned uses. No completed checklist, formal registration or independent review is claimed.
