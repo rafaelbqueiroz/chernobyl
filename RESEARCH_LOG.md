@@ -32,3 +32,9 @@ Determine whether geographic boundaries, outcome definitions, screening informat
 ## 2026-12-27 · D06 · Versioning
 
 Use commit IDs for daily work and dated tags for reviewed research milestones. A single project-wide software counter would conflate editing, methodological changes and releases. Preserve both earlier draft labels.
+
+## 2026-12-27 · D07 · Pilot SR-20261227-01
+
+The [search plan](review/PLAN.md) was committed before this run. A capped PubMed-domain web search tested selection and charting. The [register](review/records.csv) retains each candidate. Four accessible reports were charted for contrasting designs. No independent reviewer verified eligibility. The added screening stage labels distinguish incomplete retrieval from pending assessment. No empirical registry contrast was examined.
+
+D08. Prioritize pre-accident comparisons following R36 and distinguish food-pathway evidence from caesium deposition following R26. These are evidence-informed proposals for the next protocol revision, not hypotheses registered before reading these papers.

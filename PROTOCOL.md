@@ -36,7 +36,7 @@ The grid crosses five totals from 1,000 to 10,000,000 with six rate ratios (1, 1
 
 Record eligibility decisions from metadata before inspecting exposure–outcome contrasts. Document prior access to data and published findings. Freeze the search strategy, jurisdiction list, age bands, outcome definitions, exposure sources, covariates, exclusions, sensitivity analyses and code version in a timestamped public registration before confirmatory work. Add its persistent identifier here. Log later deviations with dates, reasons and knowledge of results. Classify unplanned analyses as exploratory.
 
-For a scoping review, define databases, complete search strings, dates, language limits, deduplication, screening, exclusion reasons and extraction fields. Report the selection flow using PRISMA-ScR. Current references are a targeted source inventory. No systematic or scoping review has been completed.
+For a scoping review, define databases, complete search strings, dates, language limits, deduplication, screening, exclusion reasons and extraction fields. Report the selection flow using PRISMA-ScR. The [pilot](review/README.md) is a capped discovery sample. No systematic or scoping review has been completed.
 
 ## 4. Environmental evidence
 

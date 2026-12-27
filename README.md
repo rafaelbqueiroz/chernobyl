@@ -4,7 +4,7 @@
 
 How large would a difference in cancer rates have to be for a study to detect it? This project starts with that question before attempting to interpret cancer incidence or mortality after the 1986 Chernobyl accident.
 
-**The only completed analysis uses hypothetical event counts.** This repository contains no estimates of exposure, radiation-related cancer cases or deaths. No registry records have been analyzed. The protocol has not been formally preregistered or peer reviewed.
+**The only completed quantitative analysis uses hypothetical event counts.** This repository contains no estimates of exposure, radiation-related cancer cases or deaths. No registry records have been analyzed. The protocol has not been formally preregistered or peer reviewed.
 
 [Versioning](VERSIONING.md) · [Change history](CHANGELOG.md) · [Research protocol](PROTOCOL.md) · [Evidence and sources](EVIDENCE.md) · [Research log](RESEARCH_LOG.md) · [Contribution guide](CONTRIBUTING.md)
 
@@ -36,6 +36,10 @@ git diff --exit-code -- power.csv
 ```
 
 The script overwrites the tracked CSV. The final command checks for changes against the Git index in a clean checkout. No random seed or external dataset is needed. See the [run record](RESEARCH_LOG.md) for the reference checksum.
+
+## Scoping review in progress
+
+[Read the pilot evidence map](review/README.md) and [inspect the screening register](review/records.csv). A capped discovery search identified 36 unique publications. Four reports were examined beyond their abstracts. Independent screening and broader retrieval remain pending.
 
 ## What happens next
 

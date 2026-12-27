@@ -28,3 +28,7 @@ For 100,000 combined events and RR = 1.01, the rejection probability is 0.348284
 - [Morris, White and Crowther, 2019](https://doi.org/10.1002/sim.8086) for designing future simulations using ADEMP.
 
 These are planned uses. No completed checklist, formal registration or independent review is claimed.
+
+## Pilot evidence map
+
+[SR-20261227-01](review/README.md) links each observation to a publication through stable record IDs. R02, R20 and R25 overlap E05, E06 and E02 respectively. Count each publication once.
