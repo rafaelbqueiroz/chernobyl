@@ -67,3 +67,11 @@ R02. Following a transient SCB error, both source tables were retrieved again an
 - D19. Keep the [environmental extraction](sweden/se02/environment/README.md) separate. Verify two levels of precision, preserve the Heby discrepancy, and defer geographic linkage. No individual dose estimates.
 
 R03. The historical output files and adjacency reproduced byte for byte. A regression test caught rounding of 19/21 coverage in the CSV. The rule now compares recovered integer counts and selection is unchanged. All 17 unit tests, both review checks and internal links passed. The environmental extractor reproduced both hashes. No release or independent review.
+
+## 2026-12-27 · D20–D22 · SE03
+
+- D20. The design in 5af3b53d639f9993601ce2cefeba5e3569b71926 followed SE02, deposition review and initial SCB checks. It preceded SE03 simulations. Use the named high and lower groups on historical outcomes for the first grouped placebo. D19's separation is retained for later diagnoses. No new post-1985 diagnosis data were accessed. Prior F01 visibility still precludes a claim of complete blinding.
+- D21. Reconstruct a separate [population-weighted series](sweden/se03/GEOGRAPHY.md) from 1985 stocks. Transfer Heby to 03, bound later splits and preserve source files. Retain the locked exclusion of 03 and 19. An exploratory 2007 population availability check supplied no analytic weights.
+- D22. [SE03](sweden/se03/README.md) failed both error and power requirements. Keep the main model and the negative results. Defer new endpoints. Withhold protocol freeze and SE04. Monte Carlo intervals were added after initial output inspection to quantify numerical uncertainty. Original power, bias and placebo files reproduced byte for byte.
+
+R04. All 23 unit tests, both review integrity checks and the Markdown link check passed. A repeated run matched all five SE03 CSV hashes. No release or external review.

@@ -1,0 +1,4 @@
+method,gap_ratio,limit_ratio,covered
+did,0.240723,0.608465,1
+bayes,-0.096857,0.217166,1
+ridge,-0.225253,0.243457,1

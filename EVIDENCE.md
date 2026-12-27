@@ -52,3 +52,11 @@ These are planned uses. No completed checklist, formal registration or independe
 ## C05 · Environmental availability
 
 [Source audit](sweden/se02/environment/README.md). Two published county series agree to rounding. Municipal parent codes require reconciliation before any linkage. No health inference follows.
+
+## C06 · SE03 conditional power
+
+[Pre-fit plan](sweden/se03/PLAN.md) · [Seven alternatives and MDEs](sweden/se03/power.csv) · [Simulation precision](sweden/se03/precision.csv) · [Null errors](sweden/se03/null.csv). None of the three specifications passed all scenarios. This is a design-specific simulation result. No Swedish post-1985 incidence or attributable risk was estimated.
+
+## C07 · Heby and proxy interpretation
+
+[Reconstruction](sweden/se03/GEOGRAPHY.md) · [Aligned county bounds](sweden/se03/aligned.csv) · [Protocol §9](PROTOCOL.md). The 1985 population allocation reconciles all 21 county totals. The derivation cannot establish the original authors' weighting or absorbed thyroid dose.
