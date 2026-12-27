@@ -4,7 +4,7 @@
 
 How large would a difference in cancer rates have to be for a study to detect it? This project starts with that question before attempting to interpret cancer incidence or mortality after the 1986 Chernobyl accident.
 
-**The only completed quantitative analysis uses hypothetical event counts.** This repository contains no estimates of exposure, radiation-related cancer cases or deaths. No registry records have been analyzed. The protocol has not been formally preregistered or peer reviewed.
+**The [first real-data audit](feasibility/README.md) checks coverage, not cancer risk.** Swedish aggregate records and hourly weather were retrieved. Exposure linkage remains unresolved. The power calculation below is synthetic. No attributable cases or deaths have been estimated. The protocol has not been formally preregistered or peer reviewed.
 
 [Versioning](VERSIONING.md) · [Change history](CHANGELOG.md) · [Research protocol](PROTOCOL.md) · [Evidence and sources](EVIDENCE.md) · [Research log](RESEARCH_LOG.md) · [Contribution guide](CONTRIBUTING.md)
 
@@ -45,6 +45,6 @@ The expanded search returned 5,568 database and citation occurrences. Identifier
 
 ## What happens next
 
-Reconcile supplementary records, check multilingual sources independently and complete dual screening. Pilot the feasibility assessment of historical rates, migration and surveillance before testing any association. A worldwide estimate cannot be inferred from this work.
+Reconcile supplementary records, check multilingual sources independently and complete dual screening. Verify radiation measurements, residence history and surveillance before testing any association. A worldwide estimate cannot be inferred from this work.
 
 All project documentation, code comments and change descriptions are written in English. To cite a result, link to the exact commit and claim ID. To report an error, include the relevant file, evidence and suggested correction. Keep personal health information out of public issues.

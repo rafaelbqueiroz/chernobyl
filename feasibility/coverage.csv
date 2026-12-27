@@ -1,0 +1,125 @@
+registry_id,registry,first_complete,last_complete,baseline_years_1976_1985,followup_years_1991_2017,both_windows_complete
+11200099,Belarus,1983,2017,3,27,0
+12400099,"Canada (Excl Nova Scotia, Northwest Territories, Nunavut, Quebec and Yukon)",1978,2017,8,27,0
+15200199,"Chile, Valdivia",,,0,0,0
+15600199,"China, Beijing City",2003,2017,0,15,0
+15600299,"China, Qidong City",2003,2017,0,15,0
+15600399,"China, Shanghai City",2002,2017,0,16,0
+15600799,"China, Jiashan County",1993,2017,0,25,0
+15600999,"China, Wuhan City",2003,2017,0,15,0
+15601499,"China, Zhongshan City",1998,2017,0,20,0
+15601599,"China, Nangang District, Harbin City",1998,2017,0,20,0
+15601899,"China, Yanting County",2003,2017,0,15,0
+17000199,"Colombia, Cali",1983,2017,3,27,0
+17000299,"Colombia, Bucaramanga",2013,2017,0,5,0
+17000399,"Colombia, Manizales",2013,2017,0,5,0
+17000499,"Colombia, Pasto",2003,2017,0,15,0
+18800099,Costa Rica,2003,2016,0,14,0
+19100099,Croatia,1988,2017,0,27,0
+19600099,Cyprus,1998,2017,0,20,0
+20300099,Czech Republic,1983,2017,3,27,0
+20800099,Denmark,1953,2017,10,27,1
+21800199,"Ecuador, Quito",1998,2012,0,10,0
+23300099,Estonia,1983,2017,3,27,0
+25000199,"France, Bas-Rhin",1977,2016,9,26,0
+25000299,"France, Calvados",1978,2017,8,27,0
+25000399,"France, Doubs",1978,2017,8,27,0
+25000499,"France, Haut-Rhin",1988,2017,0,27,0
+25000599,"France, Isère",1979,2017,7,27,0
+25000699,"France, Somme",1983,2017,3,27,0
+25000899,"France, Hérault",1988,2017,0,27,0
+25001499,"France, Loire-Atlantique",1998,2017,0,20,0
+25001699,"France, Manche",1994,2017,0,24,0
+25001799,"France, Vendée",1998,2017,0,20,0
+25009199,"France, Martinique",1993,2017,0,25,0
+27600299,"Germany, Hamburg",1998,2017,0,20,0
+27601299,"Germany, Bremen",2003,2017,0,15,0
+27601699,"Germany, Schleswig-Holstein",2003,2017,0,15,0
+27603099,"Germany, Saarland",1973,2017,10,27,1
+3200799,"Argentina, Mendoza",2003,2017,0,15,0
+35200099,Iceland,1958,2017,10,27,1
+35600399,"India, Mumbai",,,0,0,0
+35600499,"India, Chennai",,,0,0,0
+35600799,"India, Barshi",,,0,0,0
+35601199,"India, Dindigul Ambilikkai",,,0,0,0
+3600299,"Australia, New South Wales & Australian Capital Territory",1983,2017,3,27,0
+3600399,"Australia, Queensland",1993,2017,0,25,0
+3600499,"Australia, South",1978,2017,8,27,0
+3600599,"Australia, Tasmania",1978,2017,8,27,0
+3600699,"Australia, Victoria",1983,2017,3,27,0
+3600799,"Australia, Western",1983,2017,3,27,0
+3600899,"Australia, Northern Territory",1993,2017,0,25,0
+37200099,Ireland,1994,2017,0,24,0
+37600090,Israel: All Jews,2006,2012,0,7,0
+37600099,Israel,2006,2012,0,7,0
+38001499,"Italy, Umbria, Perugia",1994,2016,0,23,0
+38001999,"Italy, Trento",2003,2017,0,15,0
+38002999,"Italy, Syracuse",1999,2017,0,19,0
+38003399,"Italy, Palermo",2003,2017,0,15,0
+38003499,"Italy, South Tyrol",2003,2017,0,15,0
+39200299,"Japan, Miyagi Prefecture",1978,2017,8,27,0
+39200499,"Japan, Osaka",1971,2015,10,25,0
+4000099,Austria,1998,2017,0,20,0
+4000799,"Austria, Tyrol",1988,2017,0,27,0
+4000899,"Austria, Vorarlberg",1993,2017,0,25,0
+41000099,Republic of Korea,1999,2017,0,19,0
+41000299,"Republic of Korea, Busan",1998,2017,0,20,0
+41000399,"Republic of Korea, Seoul",1993,2017,0,25,0
+41000499,"Republic of Korea, Daegu",2003,2017,0,15,0
+41000599,"Republic of Korea, Daejeon",1998,2017,0,20,0
+41000899,"Republic of Korea, Ulsan",1999,2017,0,19,0
+41000999,"Republic of Korea, Jejudo",2003,2017,0,15,0
+41001099,"Republic of Korea, Gwangju",1998,2017,0,20,0
+41001199,"Republic of Korea, Incheon",1998,2017,0,20,0
+41400025,Kuwait: Kuwaiti,1998,2017,0,16,0
+42800099,Latvia,1983,2017,3,27,0
+44000099,Lithuania,1988,2017,0,27,0
+47000099,Malta,1993,2017,0,25,0
+4800046,Bahrain: Bahraini,2013,2017,0,5,0
+52800099,The Netherlands,1989,2017,0,27,0
+55400099,New Zealand,1983,2017,3,27,0
+57800099,Norway,1953,2017,10,27,1
+60800299,"Philippines, Manila",,,0,0,0
+61600799,"Poland, Kielce",1999,2017,0,19,0
+63000099,Puerto Rico,2003,2017,0,15,0
+63400068,Qatar: Qatari,,,0,0,0
+70500099,Slovenia,1983,2017,3,27,0
+72400199,"Spain, Tarragona",1983,2017,3,27,0
+72400299,"Spain, Granada",1988,2017,0,27,0
+72400399,"Spain, Murcia",1986,2017,0,27,0
+72400499,"Spain, Navarra",1977,2016,9,26,0
+72400699,"Spain, Basque Country",1987,2016,0,26,0
+72401099,"Spain, Girona",1993,2017,0,25,0
+72401199,"Spain, Canary Islands",1993,2016,0,24,0
+72401499,"Spain, La Rioja",2003,2017,0,15,0
+75600299,"Switzerland, Geneva",1973,2017,10,27,1
+75600599,"Switzerland, Vaud",1988,2017,0,27,0
+75600899,"Switzerland, Valais",1993,2017,0,25,0
+75601099,"Switzerland, Ticino",1998,2017,0,20,0
+75601199,"Switzerland, Graubünden and Glarus",1993,2017,0,25,0
+76400199,"Thailand, Chiang Mai",2003,2017,0,15,0
+76400299,"Thailand, Khon Kaen",2003,2017,0,15,0
+76400499,"Thailand, Songkhla",2003,2017,0,15,0
+76400599,"Thailand, Lampang",1993,2017,0,25,0
+79200199,"Türkiye, Izmir",1998,2017,0,20,0
+79200299,"Türkiye, Antalya",1998,2012,0,15,0
+80000299,"Uganda, Kyadondo County",,,0,0,0
+82600199,"UK, England",1971,2017,10,27,1
+82602099,"UK, Scotland",1978,2017,8,27,0
+82603099,"UK, Northern Ireland",1993,2017,0,25,0
+82604099,"UK, Wales",2003,2017,0,15,0
+84000310,"USA, California, Los Angeles County: White",1973,2017,10,27,1
+84000320,"USA, California, Los Angeles County: Chinese",1973,2017,10,27,1
+84000322,"USA, California, Los Angeles County: Korean",1973,2017,10,27,1
+84000323,"USA, California, Los Angeles County: Filipino",1973,2017,10,27,1
+84000330,"USA, California, Los Angeles County: Black",1973,2017,10,27,1
+84000350,"USA, California, Los Angeles County: Hispanic White",1973,2017,10,27,1
+84000360,"USA, California, Los Angeles County: Non-Hispanic White",1973,2017,10,27,1
+84000399,"USA, California, Los Angeles (SEER)",1973,2017,10,27,1
+84002010,"USA, SEER (9 registries): White",1978,2017,8,27,0
+84002030,"USA, SEER (9 registries): Black",1978,2017,8,27,0
+84002099,"USA, SEER (9 registries)",1978,2017,8,27,0
+84008010,"USA, NPCR: White",1998,2017,0,20,0
+84008029,"USA, NPCR: Asian and Pacific Islander",1998,2017,0,20,0
+84008030,"USA, NPCR: Black",1998,2017,0,20,0
+84008099,"USA, NPCR (45 States and Washington DC)",1998,2017,0,20,0

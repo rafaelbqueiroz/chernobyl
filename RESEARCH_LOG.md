@@ -46,3 +46,8 @@ D08. Prioritize pre-accident comparisons following R36 and distinguish food-path
 - D11. Add Seveso and European air pollution cohorts after planning to examine geographic grouping and incidence versus mortality. Keep external comparators separate. The [proposed validation exercise](review/SR-20261227-02/METHODS.md) follows reading the Swedish evidence and remains exploratory. No empirical risk model was fitted.
 
 The archived CSV files passed checksum and reconciliation tests before publication. Full-text eligibility, independent screening and source funding disclosures remain open. No release tag was created.
+
+## 2026-12-27 · D12–D13 · F01
+
+- D12. Start [feasibility](feasibility/README.md) while literature review is pending. Sweden was selected after reading R36 and W19.1. Gävleborg tests access, not representativeness. Aggregate outcomes were visible during these checks. Disclose this prior access in any registration. No trend, dose or association model was fitted. The [later Swedish study](https://pubmed.ncbi.nlm.nih.gov/38912388/) was published in 2023. Its dose series ended in 2020.
+- D13. Model-assisted votes may prioritize screening or flag disagreements. Different prompts or models alone do not establish independent review. Preserve the pending reviewer fields until separate, accountable eligibility decisions are recorded. The 100-per-spelling limits for Crossref and OpenAlex remain in the expanded search methods. ELAPSE and Fukushima inform design but do not resolve ascertainment bias here.

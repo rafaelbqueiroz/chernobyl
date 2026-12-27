@@ -36,3 +36,7 @@ These are planned uses. No completed checklist, formal registration or independe
 ## Expanded retrieval
 
 [SR-20261227-02](review/SR-20261227-02/README.md) separates [selected Chernobyl evidence](review/SR-20261227-02/EVIDENCE.md) from [outside methods](review/SR-20261227-02/METHODS.md). Study-level independence has not been established.
+
+## C02 · Availability only
+
+[F01](feasibility/README.md) and the [registry table](feasibility/coverage.csv) document the first aggregate data checks. Completeness is conditional on the stated age, sex and calendar requirements. No association estimate was produced.
