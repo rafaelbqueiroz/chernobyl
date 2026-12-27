@@ -63,3 +63,7 @@ Assess published maps against independent stations in spatial blocks. Report cov
 Before fitting the primary contrast, plan simulations using ADEMP. Define aims, data-generating mechanisms, estimands, methods and performance measures. Include unequal denominators, overdispersion, regional dependence, exposure error and changes in detection. Justify parameter ranges from external evidence, freeze the grid and record seeds and software. Use at least 5,000 replicates per scenario. Report Monte Carlo uncertainty, false positive rates, power, interval coverage and failed fits. Do not calculate retrospective power from the observed effect.
 
 For E06, separate estimates through 2005 from later projections. Match populations, counterfactuals, time horizons and uncertainties. Require a reproducible prediction for the selected endpoint and an independent estimate of excess risk. Do not interpolate linearly to 2065, compare predicted excess with total observed counts or add overlapping populations. If the counterfactual is unsupported, publish a comparability assessment only.
+
+## 7. SE01 exploratory amendment
+
+The [county baseline](sweden/README.md) uses 1970–1985 at the project owner’s request, extending the historical window in section 5 for this pilot only. It is a descriptive all-age analysis with no exposure linkage. The [time restriction and audit](sweden/PLAN.md) apply only to SE01. Priority A screening is paused.

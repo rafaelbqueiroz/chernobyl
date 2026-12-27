@@ -4,7 +4,7 @@
 
 How large would a difference in cancer rates have to be for a study to detect it? This project starts with that question before attempting to interpret cancer incidence or mortality after the 1986 Chernobyl accident.
 
-**The [first real-data audit](feasibility/README.md) checks coverage, not cancer risk.** Swedish aggregate records and hourly weather were retrieved. Exposure linkage remains unresolved. The power calculation below is synthetic. No attributable cases or deaths have been estimated. The protocol has not been formally preregistered or peer reviewed.
+**[Sweden baseline, 1970–1985](sweden/README.md)** · Recorded thyroid cancer incidence differed across counties after standardization. This result concerns only the historical baseline. No deposition layer was linked to cancer records. The [initial data audit](feasibility/README.md) and [power example](power.py) are separate. No attributable cases or deaths have been estimated. The protocol has not been formally preregistered or peer reviewed.
 
 [Versioning](VERSIONING.md) · [Change history](CHANGELOG.md) · [Research protocol](PROTOCOL.md) · [Evidence and sources](EVIDENCE.md) · [Research log](RESEARCH_LOG.md) · [Contribution guide](CONTRIBUTING.md)
 
@@ -43,8 +43,8 @@ The script overwrites the tracked CSV. The final command checks for changes agai
 
 The expanded search returned 5,568 database and citation occurrences. Identifier matching produced 3,409 candidate records and left 24 reference slots unresolved. Another 80 ranked web results are logged separately. These are retrieval counts. No final inclusion count is available.
 
-## What happens next
+## Current scope
 
-Reconcile supplementary records, check multilingual sources independently and complete dual screening. Verify radiation measurements, residence history and surveillance before testing any association. A worldwide estimate cannot be inferred from this work.
+The 552 priority A records remain on hold. SE01 documents the baseline and [environmental data access](sweden/ENVIRONMENT.md) separately. Later outcome analysis remains outside this stage.
 
 All project documentation, code comments and change descriptions are written in English. To cite a result, link to the exact commit and claim ID. To report an error, include the relevant file, evidence and suggested correction. Keep personal health information out of public issues.

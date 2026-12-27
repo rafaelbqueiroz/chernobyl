@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="930" height="978" viewBox="0 0 930 978" role="img">
+<title>Swedish thyroid cancer incidence by county, 1970–1985</title>
+<rect width="930" height="978" fill="#ffffff"/>
+<g font-family="Arial,Helvetica,sans-serif" fill="#142f46">
+<text x="24" y="40" font-size="28" text-anchor="start" font-weight="bold">Thyroid cancer in Sweden before 1986</text>
+<text x="24" y="70" font-size="18" text-anchor="start" font-weight="normal">1970–1985   /   21 counties   /   Standardized by age, sex and year</text>
+<text x="24" y="112" font-size="14" text-anchor="start" font-weight="bold">COUNTY</text>
+<text x="455" y="112" font-size="14" text-anchor="middle" font-weight="bold">OBSERVED / EXPECTED</text>
+<text x="796" y="112" font-size="15" text-anchor="middle" font-weight="bold">SIR   (95% interval)</text>
+<rect x="16" y="126" width="898" height="36" fill="#f1f6f8"/>
+<rect x="16" y="198" width="898" height="36" fill="#f1f6f8"/>
+<rect x="16" y="270" width="898" height="36" fill="#f1f6f8"/>
+<rect x="16" y="342" width="898" height="36" fill="#f1f6f8"/>
+<rect x="16" y="414" width="898" height="36" fill="#f1f6f8"/>
+<rect x="16" y="486" width="898" height="36" fill="#f1f6f8"/>
+<rect x="16" y="558" width="898" height="36" fill="#f1f6f8"/>
+<rect x="16" y="630" width="898" height="36" fill="#f1f6f8"/>
+<rect x="16" y="702" width="898" height="36" fill="#f1f6f8"/>
+<rect x="16" y="774" width="898" height="36" fill="#f1f6f8"/>
+<rect x="16" y="846" width="898" height="36" fill="#f1f6f8"/>
+<path d="M265.7 126V882" stroke="#cad7dd" stroke-width="1"/>
+<text x="265.7" y="905" font-size="14" text-anchor="middle" font-weight="normal">0.50</text>
+<path d="M349.95 126V882" stroke="#cad7dd" stroke-width="1"/>
+<text x="349.95" y="905" font-size="14" text-anchor="middle" font-weight="normal">0.75</text>
+<path d="M434.2 126V882" stroke="#1c4966" stroke-width="2"/>
+<text x="434.2" y="905" font-size="14" text-anchor="middle" font-weight="normal">1.00</text>
+<path d="M518.45 126V882" stroke="#cad7dd" stroke-width="1"/>
+<text x="518.45" y="905" font-size="14" text-anchor="middle" font-weight="normal">1.25</text>
+<path d="M602.7 126V882" stroke="#cad7dd" stroke-width="1"/>
+<text x="602.7" y="905" font-size="14" text-anchor="middle" font-weight="normal">1.50</text>
+<text x="26" y="150" font-size="17" text-anchor="start" font-weight="normal">Östergötlands</text>
+<path d="M539.16 144H640.99" stroke="#367994" stroke-width="3"/>
+<circle cx="588.11" cy="144" r="5.5" fill="#084865"/>
+<text x="797" y="150" font-size="16" text-anchor="middle" font-weight="normal">1.46   (1.31–1.61)</text>
+<text x="26" y="186" font-size="17" text-anchor="start" font-weight="normal">Västerbottens</text>
+<path d="M447.68 180H569.24" stroke="#367994" stroke-width="3"/>
+<circle cx="505.1" cy="180" r="5.5" fill="#084865"/>
+<text x="797" y="186" font-size="16" text-anchor="middle" font-weight="normal">1.21   (1.04–1.40)</text>
+<text x="26" y="222" font-size="17" text-anchor="start" font-weight="normal">Skåne</text>
+<path d="M460.58 216H516.02" stroke="#367994" stroke-width="3"/>
+<circle cx="487.56" cy="216" r="5.5" fill="#084865"/>
+<text x="797" y="222" font-size="16" text-anchor="middle" font-weight="normal">1.16   (1.08–1.24)</text>
+<text x="26" y="258" font-size="17" text-anchor="start" font-weight="normal">Kronobergs</text>
+<path d="M403.55 252H537.67" stroke="#367994" stroke-width="3"/>
+<circle cx="466.1" cy="252" r="5.5" fill="#084865"/>
+<text x="797" y="258" font-size="16" text-anchor="middle" font-weight="normal">1.09   (0.91–1.31)</text>
+<text x="26" y="294" font-size="17" text-anchor="start" font-weight="normal">Västmanlands</text>
+<path d="M407.03 288H521.82" stroke="#367994" stroke-width="3"/>
+<circle cx="461.07" cy="288" r="5.5" fill="#084865"/>
+<text x="797" y="294" font-size="16" text-anchor="middle" font-weight="normal">1.08   (0.92–1.26)</text>
+<text x="26" y="330" font-size="17" text-anchor="start" font-weight="normal">Uppsala</text>
+<path d="M407.34 324H520.57" stroke="#367994" stroke-width="3"/>
+<circle cx="460.68" cy="324" r="5.5" fill="#084865"/>
+<text x="797" y="330" font-size="16" text-anchor="middle" font-weight="normal">1.08   (0.92–1.26)</text>
+<text x="26" y="366" font-size="17" text-anchor="start" font-weight="normal">Kalmar</text>
+<path d="M405.5 360H514.58" stroke="#367994" stroke-width="3"/>
+<circle cx="456.97" cy="360" r="5.5" fill="#084865"/>
+<text x="797" y="366" font-size="16" text-anchor="middle" font-weight="normal">1.07   (0.91–1.24)</text>
+<text x="26" y="402" font-size="17" text-anchor="start" font-weight="normal">Jönköpings</text>
+<path d="M404.08 396H500.79" stroke="#367994" stroke-width="3"/>
+<circle cx="449.97" cy="396" r="5.5" fill="#084865"/>
+<text x="797" y="402" font-size="16" text-anchor="middle" font-weight="normal">1.05   (0.91–1.20)</text>
+<text x="26" y="438" font-size="17" text-anchor="start" font-weight="normal">Jämtlands</text>
+<path d="M375.38 432H518.46" stroke="#367994" stroke-width="3"/>
+<circle cx="441.44" cy="432" r="5.5" fill="#084865"/>
+<text x="797" y="438" font-size="16" text-anchor="middle" font-weight="normal">1.02   (0.83–1.25)</text>
+<text x="26" y="474" font-size="17" text-anchor="start" font-weight="normal">Örebro</text>
+<path d="M382.28 468H481.15" stroke="#367994" stroke-width="3"/>
+<circle cx="428.98" cy="468" r="5.5" fill="#084865"/>
+<text x="797" y="474" font-size="16" text-anchor="middle" font-weight="normal">0.98   (0.85–1.14)</text>
+<text x="26" y="510" font-size="17" text-anchor="start" font-weight="normal">Norrbottens</text>
+<path d="M377.27 504H485.07" stroke="#367994" stroke-width="3"/>
+<circle cx="427.92" cy="504" r="5.5" fill="#084865"/>
+<text x="797" y="510" font-size="16" text-anchor="middle" font-weight="normal">0.98   (0.83–1.15)</text>
+<text x="26" y="546" font-size="17" text-anchor="start" font-weight="normal">Södermanlands</text>
+<path d="M369.66 540H474.12" stroke="#367994" stroke-width="3"/>
+<circle cx="418.75" cy="540" r="5.5" fill="#084865"/>
+<text x="797" y="546" font-size="16" text-anchor="middle" font-weight="normal">0.95   (0.81–1.12)</text>
+<text x="26" y="582" font-size="17" text-anchor="start" font-weight="normal">Västra Götalands</text>
+<path d="M396.16 576H439.55" stroke="#367994" stroke-width="3"/>
+<circle cx="417.31" cy="576" r="5.5" fill="#084865"/>
+<text x="797" y="582" font-size="16" text-anchor="middle" font-weight="normal">0.95   (0.89–1.02)</text>
+<text x="26" y="618" font-size="17" text-anchor="start" font-weight="normal">Hallands</text>
+<path d="M360.84 612H470.87" stroke="#367994" stroke-width="3"/>
+<circle cx="412.3" cy="612" r="5.5" fill="#084865"/>
+<text x="797" y="618" font-size="16" text-anchor="middle" font-weight="normal">0.94   (0.78–1.11)</text>
+<text x="26" y="654" font-size="17" text-anchor="start" font-weight="normal">Blekinge</text>
+<path d="M350.08 648H480.16" stroke="#367994" stroke-width="3"/>
+<circle cx="410.14" cy="648" r="5.5" fill="#084865"/>
+<text x="797" y="654" font-size="16" text-anchor="middle" font-weight="normal">0.93   (0.75–1.14)</text>
+<text x="26" y="690" font-size="17" text-anchor="start" font-weight="normal">Västernorrlands</text>
+<path d="M360.68 684H457.23" stroke="#367994" stroke-width="3"/>
+<circle cx="406.16" cy="684" r="5.5" fill="#084865"/>
+<text x="797" y="690" font-size="16" text-anchor="middle" font-weight="normal">0.92   (0.78–1.07)</text>
+<text x="26" y="726" font-size="17" text-anchor="start" font-weight="normal">Stockholms</text>
+<path d="M381.59 720H422.61" stroke="#367994" stroke-width="3"/>
+<circle cx="401.58" cy="720" r="5.5" fill="#084865"/>
+<text x="797" y="726" font-size="16" text-anchor="middle" font-weight="normal">0.90   (0.84–0.97)</text>
+<text x="26" y="762" font-size="17" text-anchor="start" font-weight="normal">Dalarnas</text>
+<path d="M327.41 756H415.32" stroke="#367994" stroke-width="3"/>
+<circle cx="368.73" cy="756" r="5.5" fill="#084865"/>
+<text x="797" y="762" font-size="16" text-anchor="middle" font-weight="normal">0.81   (0.68–0.94)</text>
+<text x="26" y="798" font-size="17" text-anchor="start" font-weight="normal">Värmlands</text>
+<path d="M326.37 792H413.22" stroke="#367994" stroke-width="3"/>
+<circle cx="367.21" cy="792" r="5.5" fill="#084865"/>
+<text x="797" y="798" font-size="16" text-anchor="middle" font-weight="normal">0.80   (0.68–0.94)</text>
+<text x="26" y="834" font-size="17" text-anchor="start" font-weight="normal">Gävleborgs</text>
+<path d="M320.28 828H405.14" stroke="#367994" stroke-width="3"/>
+<circle cx="360.17" cy="828" r="5.5" fill="#084865"/>
+<text x="797" y="834" font-size="16" text-anchor="middle" font-weight="normal">0.78   (0.66–0.91)</text>
+<text x="26" y="870" font-size="17" text-anchor="start" font-weight="normal">Gotlands</text>
+<path d="M259.85 864H462.04" stroke="#367994" stroke-width="3"/>
+<circle cx="346.2" cy="864" r="5.5" fill="#084865"/>
+<text x="797" y="870" font-size="16" text-anchor="middle" font-weight="normal">0.74   (0.48–1.08)</text>
+<text x="24" y="941" font-size="15" text-anchor="start" font-weight="normal">1.00 = expected incidence. Pointwise Poisson intervals, without multiplicity adjustment.</text>
+<text x="24" y="963" font-size="14" text-anchor="start" font-weight="normal">Sources: Socialstyrelsen and Statistics Sweden. SE01. Descriptive comparison only.</text>
+</g></svg>

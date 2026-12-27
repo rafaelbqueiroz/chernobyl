@@ -40,3 +40,7 @@ These are planned uses. No completed checklist, formal registration or independe
 ## C02 · Availability only
 
 [F01](feasibility/README.md) and the [registry table](feasibility/coverage.csv) document the first aggregate data checks. Completeness is conditional on the stated age, sex and calendar requirements. No association estimate was produced.
+
+## C03 · SE01 exploratory baseline
+
+[Source and methods](sweden/README.md) · [County estimates](sweden/counties.csv) · [Conditional tests](sweden/tests.csv). Unequal recorded incidence in 1970–1985 is not evidence about accident effects. The SSM and SGU inventory is separate.

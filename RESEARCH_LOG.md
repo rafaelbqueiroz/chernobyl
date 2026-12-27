@@ -51,3 +51,11 @@ The archived CSV files passed checksum and reconciliation tests before publicati
 
 - D12. Start [feasibility](feasibility/README.md) while literature review is pending. Sweden was selected after reading R36 and W19.1. Gävleborg tests access, not representativeness. Aggregate outcomes were visible during these checks. Disclose this prior access in any registration. No trend, dose or association model was fitted. The [later Swedish study](https://pubmed.ncbi.nlm.nih.gov/38912388/) was published in 2023. Its dose series ended in 2020.
 - D13. Model-assisted votes may prioritize screening or flag disagreements. Different prompts or models alone do not establish independent review. Preserve the pending reviewer fields until separate, accountable eligibility decisions are recorded. The 100-per-spelling limits for Crossref and OpenAlex remain in the expanded search methods. ELAPSE and Fukushima inform design but do not resolve ascertainment bias here.
+
+## 2026-12-27 · D14–D16 · SE01
+
+- D14. Pause the 552 priority A records. Use only 1970–1985 diagnoses for the Sweden pilot. Prior visibility of F01 prevents a claim of full blinding. The [boundary audit](sweden/PLAN.md) preceded the global test. Heby was reassigned in denominators following administrative documentation and rate reconciliation. No later outcomes were examined to test discontinuities.
+- D15. Lock internal standardization, sensitivity windows and shrinkage in commit 8007134db7af6824819f6be0287b8a79a68c97a3. [SE01 results](sweden/README.md) show baseline heterogeneity and limited rank stability. No prespecified exposure contrast, causal attribution or formal registration is claimed. Nonspatial smoothing avoids inventing adjacency for islands.
+- D16. After baseline calculations, inspect SSM and SGU metadata separately. No linkage performed. Distinguish tiles and mixed survey vintages from numeric deposition estimates. Clarify ERA5 scope in F01. Archive public aggregate inputs for offline reproduction because a repeat SCB request returned HTTP 503.
+
+R02. Following a transient SCB error, both source tables were retrieved again and the normalized CSV matched byte for byte. The offline analysis reproduced both published result tables. All 11 unit tests, both review integrity checks and the internal link audit passed.

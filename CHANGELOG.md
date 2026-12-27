@@ -1,6 +1,7 @@
 # Change history
 
 ## Unreleased
+- Completed [SE01](sweden/README.md), an exploratory 21-county baseline audit. Screening remains paused.
 - Checked [Swedish registry and weather availability](feasibility/README.md) and audited CI5plus time coverage.
 
 - Expanded multilingual retrieval and citation tracking in [SR-20261227-02](review/SR-20261227-02/README.md). Added seven methodological comparators and a pending screening queue.

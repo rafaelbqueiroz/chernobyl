@@ -39,3 +39,9 @@ Credit: International Agency for Research on Cancer, Cancer Incidence in Five Co
 ## Next decision
 
 Obtain a verified Swedish historical radiation series or a documented dose reconstruction and assess independent validation. Check matched population denominators, migration, screening and age-at-exposure resolution. Until then the output is a data availability audit, not a cancer trend analysis.
+
+## SE01 clarification · 27 December 2026
+
+The Open-Meteo ERA5 request tested surface precipitation and 10 m wind only. The [historical API](https://open-meteo.com/en/docs/historical-weather-api) also lists 100 m wind, which this check did not retrieve. These fields are insufficient for three-dimensional atmospheric transport. The full [Copernicus CDS ERA5 pressure-level product](https://cds.climate.copernicus.eu/datasets/reanalysis-era5-pressure-levels) provides 37 pressure levels. Do not confuse it with the [13-level time-series subset](https://cds.climate.copernicus.eu/datasets/reanalysis-era5-pressure-levels-timeseries). Any future FLEXPART or HYSPLIT assessment would require separate verification of model-specific meteorological inputs, including vertical and surface fields. No three-dimensional simulation was performed.
+
+See [SE01](../sweden/README.md) for the baseline-only analysis and the [separate Swedish environmental inventory](../sweden/ENVIRONMENT.md). F01's later outcome tables were excluded.
