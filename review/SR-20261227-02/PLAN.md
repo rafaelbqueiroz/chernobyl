@@ -1,0 +1,13 @@
+# Expanded scoping review plan | SR-20261227-02
+
+2026-12-27. Working amendment to the [pilot](../PLAN.md), recorded after the pilot and endpoint availability checks, before the expanded queries. No formal registration. Prior knowledge includes the pilot. Use the existing population, concept, context and exclusion rules for the Chernobyl stream. No language restriction. Verify dates from 26 April 1986 through 27 December 2026 at eligibility review.
+
+## Search design
+
+1. Retrieve PubMed and Europe PMC title/abstract matches for (Chernobyl OR Chornobyl) AND (cancer OR carcinoma OR leukemia OR leukaemia OR neoplasm* OR malignan* OR lymphoma OR dosimetry OR deposition). Page through available results. Keep records missing human indexing. Search Russian and Ukrainian titles and abstracts using local terms for the accident, cancer, tumors, leukemia, mortality and dose. Retain original identifiers. Language indexing and search language are different variables.
+2. Supplement with Crossref title searches and OpenAlex search for Chernobyl cancer and Chornobyl cancer. Use focused supplementary searches for UNSCEAR, IARC, WHO, IAEA and regional sources. Preserve exact executable queries, access failures, caps and results separately. Trace citations from pilot anchors where available.
+3. Add a separate methods stream. Seek human radiation epidemiology examples from Hiroshima and Nagasaki, Fukushima, occupational cohorts, Techa River and natural background radiation. Include observational or methodological papers with transferable approaches to dose uncertainty, ascertainment, latency, confounding or selection. Select contrasting designs deliberately. Do not transfer effect estimates or pool these with Chernobyl studies.
+4. Record identifiers, deduplicate by PMID then DOI or source accession and flag uncertain matches. Retain overlap with the pilot. Map retrieval separately from eligibility. Do not automatically exclude records by keyword. Preserve citations and metadata rather than full articles.
+5. Chart selected report sections and abstracts separately. Distinguish published findings, project interpretations and decisions. Prioritize studies that challenge assumptions. No formal bias score or meta-analysis. Use the PRISMA-ScR item audit and report incomplete screening. Full eligibility requires independent screening, source-language verification when needed, reconciled decisions and full-text reasons. Record deviations and unresolved access.
+
+A research example can inform a design without identifying a causal effect in the target population. Compare exposures, populations, data linkage and outcome definitions before recommending transfer.
