@@ -1,0 +1,9 @@
+query,expression,reported,retrieved,status
+rus,"(Chernobyl[tiab] OR Chornobyl[tiab] OR ""Chernobyl Nuclear Accident""[mh]) AND rus[la]",1206,1206,complete
+ukr,"(Chernobyl[tiab] OR Chornobyl[tiab] OR ""Chernobyl Nuclear Accident""[mh]) AND ukr[la]",444,444,complete
+21406336-citations,https://www.ebi.ac.uk/europepmc/webservices/rest/MED/21406336/citations,159,159,complete
+21406336-references,https://www.ebi.ac.uk/europepmc/webservices/rest/MED/21406336/references,31,31,complete
+16628547-citations,https://www.ebi.ac.uk/europepmc/webservices/rest/MED/16628547/citations,69,69,complete
+16628547-references,https://www.ebi.ac.uk/europepmc/webservices/rest/MED/16628547/references,53,53,complete
+24811728-citations,https://www.ebi.ac.uk/europepmc/webservices/rest/MED/24811728/citations,3,3,complete
+24811728-references,https://www.ebi.ac.uk/europepmc/webservices/rest/MED/24811728/references,10,10,complete

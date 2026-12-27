@@ -1,0 +1,11 @@
+query,expression,reported,retrieved,status
+PM1,(Chernobyl[tiab] OR Chornobyl[tiab]) AND (cancer[tiab] OR carcinoma[tiab] OR leukemia[tiab] OR leukaemia[tiab] OR neoplasm*[tiab] OR malignan*[tiab] OR lymphoma[tiab] OR dosimetry[tiab] OR deposition[tiab]),1595,1595,complete
+PM2,(Чернобыль*[tiab] OR Чернобыл*[tiab]) AND (рак[tiab] OR опухол*[tiab] OR лейкоз*[tiab] OR смертност*[tiab] OR доз*[tiab]),0,0,complete
+PM3,(Чорнобиль*[tiab] OR Чорнобил*[tiab]) AND (рак[tiab] OR пухлин*[tiab] OR лейкем*[tiab] OR смертніст*[tiab] OR доз*[tiab]),0,0,complete
+EP1,TITLE_ABS:(Chernobyl OR Chornobyl) AND TITLE_ABS:(cancer OR carcinoma OR leukemia OR leukaemia OR neoplasm* OR malignan* OR lymphoma OR dosimetry OR deposition),1597,1597,complete
+EP2,TITLE_ABS:(Чернобыль* OR Чернобыл*) AND TITLE_ABS:(рак OR опухол* OR лейкоз* OR смертност* OR доз*),0,0,complete
+EP3,TITLE_ABS:(Чорнобиль* OR Чорнобил*) AND TITLE_ABS:(рак OR пухлин* OR лейкем* OR смертніст* OR доз*),1,1,complete
+CR1,Chernobyl cancer,2481610,100,ranked subset
+CR2,Chornobyl cancer,2476660,100,ranked subset
+OA1,Chernobyl cancer,21019,100,ranked subset
+OA2,Chornobyl cancer,2652,100,ranked subset

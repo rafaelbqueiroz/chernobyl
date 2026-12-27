@@ -38,3 +38,11 @@ Use commit IDs for daily work and dated tags for reviewed research milestones. A
 The [search plan](review/PLAN.md) was committed before this run. A capped PubMed-domain web search tested selection and charting. The [register](review/records.csv) retains each candidate. Four accessible reports were charted for contrasting designs. No independent reviewer verified eligibility. The added screening stage labels distinguish incomplete retrieval from pending assessment. No empirical registry contrast was examined.
 
 D08. Prioritize pre-accident comparisons following R36 and distinguish food-pathway evidence from caesium deposition following R26. These are evidence-informed proposals for the next protocol revision, not hypotheses registered before reading these papers.
+
+## 2026-12-27 · D09–D11 · Expanded retrieval
+
+- D09. After the pilot, commit 467681afddb566dcdd4cf6ae2faeb944e1e4b6fc recorded the [expanded plan](review/SR-20261227-02/PLAN.md). The run adds unrestricted paging for the defined primary queries and targeted supplements. This was not a registered protocol.
+- D10. After observing sparse Cyrillic retrieval, add PubMed language-index queries without outcome restrictions. Retain irrelevant hits until screening. The first citation pass missed a second page of 59 records. The final export includes it. Duplicate counts refer to identifiers only.
+- D11. Add Seveso and European air pollution cohorts after planning to examine geographic grouping and incidence versus mortality. Keep external comparators separate. The [proposed validation exercise](review/SR-20261227-02/METHODS.md) follows reading the Swedish evidence and remains exploratory. No empirical risk model was fitted.
+
+The archived CSV files passed checksum and reconciliation tests before publication. Full-text eligibility, independent screening and source funding disclosures remain open. No release tag was created.

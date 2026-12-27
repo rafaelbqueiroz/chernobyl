@@ -1,0 +1,26 @@
+# Seven methodological comparators
+
+This purposive sample uses indexed abstracts or record excerpts, not a systematic review of each field. The first five settings involve ionizing radiation. Two additional environmental examples were added after the plan to examine geographic assignment and endpoint choice. These are design analogies. No effect estimate is transported to Chernobyl.
+
+| Setting and source | What the study did | Proposed use here | Transfer limit |
+|---|---|---|---|
+| Hiroshima and Nagasaki, [Life Span Study](https://pubmed.ncbi.nlm.nih.gov/28319463/) · W09.1 | Linked population cancer registries, revised individual doses, adjusted for smoking and reported excess relative and absolute risks | Report both scales with person-time, age at exposure and attained age. Compare dose revisions on the same eligible population | Acute exposure, survivor selection and registry catchments differ from fallout exposure |
+| Japan, [Fukushima thyroid surveys](https://pubmed.ncbi.nlm.nih.gov/30489622/) · W10.1 | Compared cancers detected in two ultrasound rounds across ages | Separate first-screen prevalence from later detection. Count invited, examined, referred, biopsied and confirmed cases for each round | Different monitoring dates, background prevalence and doses preclude importing a screening correction |
+| France, UK and US, [INWORKS](https://pubmed.ncbi.nlm.nih.gov/37586731/) · W11.1 | Used monitored workers, lagged cumulative dose and sensitivity analyses by employment period and cancer site | Prespecify biologically motivated lags by outcome. Compare calendar eras of dose quality and disclose all sensitivity analyses | Healthy-worker selection and external occupational exposure differ from childhood iodine intake |
+| Southern Urals, [Techa River cohort](https://pubmed.ncbi.nlm.nih.gov/23289384/) · W12.2 | Reconstructed individual doses for protracted internal and external exposures and modeled solid cancer mortality over decades | Retain dose histories, follow-up boundaries and changes to reconstruction. Separate shared area uncertainty from person-level error | Different radionuclide mix and pathways. Mortality depends on survival and certification |
+| India, [Karunagappally cohort](https://pubmed.ncbi.nlm.nih.gov/19066487/) · W13.1 | Combined indoor and outdoor household measurements with occupancy factors | Compare residence-only and time-weighted estimates where histories support both. Recalculate power under a narrow exposure range | Chronic natural background is not an acute release. A weak contrast cannot exclude small effects |
+| Italy, [Seveso accident](https://pubmed.ncbi.nlm.nih.gov/8399687/) · W17.1 | Followed residents in contamination zones and an external comparison population. The most exposed zone had few cases | Show denominators and uncertainty by zone. Test sensitivity to boundaries and time in residence before interpreting a gradient | Dioxin toxicology differs. Geographic classification is the transferable feature |
+| European cities and countries, [ELAPSE](https://pubmed.ncbi.nlm.nih.gov/39455045/) · W18.1 | Compared lung cancer incidence and mortality associations in the same administrative cohorts | Align calendar time, person-time and eligible populations before comparing incidence with mortality. Document treatment and survival changes | Ambient pollution exposures and cancer survival patterns differ |
+
+## Proposed first validation exercise
+
+**Question.** How much would a geographic association change after accounting for pre-1986 rates and differences in case detection? This question was motivated by R36 and W19.1 after reading their results. It is exploratory.
+
+1. Build a site-by-year matrix with historical boundaries, ascertainment dates, age and sex denominators, coverage and migration. Reject incompatible area joins and record why.
+2. On age-standardized pre-1986 data, check whether later exposure strata already predict rates. Report differences and uncertainty rather than treating a nonsignificant test as proof of comparability.
+3. Distinguish exposure proxies from organ dose. Keep models on comparable populations and document missingness and changes in sample composition.
+4. Compare baseline-adjusted, surveillance-adjusted and migration-sensitive estimates on the same subset. Specify the role of each variable before adjustment. Screening triggered by exposure status can lie on the detection pathway. Mechanical adjustment can introduce bias.
+5. Where possible, compare first examination, repeat examinations and clinically detected cases separately. If the required histories are unavailable, publish the missing-data map and do not claim to isolate the radiation component.
+6. Use synthetic data with a known null and non-null effect to measure false positives, bias, interval coverage and power before analyzing registry contrasts. Freeze the design and document prior knowledge before any confirmatory analysis.
+
+**Candidate deliverable.** An auditable comparison of how much geographic estimates depend on baseline incidence, surveillance, migration and exposure measurement. A finding that these components cannot be separated in public data would itself constrain what can be claimed. Novelty remains unverified.

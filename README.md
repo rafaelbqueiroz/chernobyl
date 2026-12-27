@@ -39,10 +39,12 @@ The script overwrites the tracked CSV. The final command checks for changes agai
 
 ## Scoping review in progress
 
-[Read the pilot evidence map](review/README.md) and [inspect the screening register](review/records.csv). A capped discovery search identified 36 unique publications. Four reports were examined beyond their abstracts. Independent screening and broader retrieval remain pending.
+[Expanded review](review/SR-20261227-02/README.md) · [Multilingual evidence](review/SR-20261227-02/EVIDENCE.md) · [Seven comparator designs](review/SR-20261227-02/METHODS.md) · [Original pilot](review/README.md)
+
+The expanded search returned 5,568 database and citation occurrences. Identifier matching produced 3,409 candidate records and left 24 reference slots unresolved. Another 80 ranked web results are logged separately. These are retrieval counts. No final inclusion count is available.
 
 ## What happens next
 
-The first proposed empirical step is a European feasibility assessment. It will check whether historical monitoring and cancer registries cover comparable places, years and populations. If they do not, the output will document those gaps. A worldwide estimate cannot be inferred from this pilot.
+Reconcile supplementary records, check multilingual sources independently and complete dual screening. Pilot the feasibility assessment of historical rates, migration and surveillance before testing any association. A worldwide estimate cannot be inferred from this work.
 
 All project documentation, code comments and change descriptions are written in English. To cite a result, link to the exact commit and claim ID. To report an error, include the relevant file, evidence and suggested correction. Keep personal health information out of public issues.

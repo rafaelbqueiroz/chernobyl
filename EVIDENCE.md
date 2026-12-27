@@ -32,3 +32,7 @@ These are planned uses. No completed checklist, formal registration or independe
 ## Pilot evidence map
 
 [SR-20261227-01](review/README.md) links each observation to a publication through stable record IDs. R02, R20 and R25 overlap E05, E06 and E02 respectively. Count each publication once.
+
+## Expanded retrieval
+
+[SR-20261227-02](review/SR-20261227-02/README.md) separates [selected Chernobyl evidence](review/SR-20261227-02/EVIDENCE.md) from [outside methods](review/SR-20261227-02/METHODS.md). Study-level independence has not been established.

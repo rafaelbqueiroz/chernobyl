@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Expanded multilingual retrieval and citation tracking in [SR-20261227-02](review/SR-20261227-02/README.md). Added seven methodological comparators and a pending screening queue.
+
 - Recorded SR-20261227-01 with a search log, provisional evidence chart, reporting audit and count checks.
 
 - Adopted commit-based draft citations and milestone tags for future research snapshots. See [versioning](VERSIONING.md).
